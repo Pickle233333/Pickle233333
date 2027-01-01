@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Locale Relay · Pickle</title><link rel="stylesheet" href="../studio.css"><link rel="stylesheet" href="../review.css">
+<body class="audio"><main><nav><a href="../">← Pickle</a><a href="https://github.com/Pickle233333/Pickle233333/tree/main/locale-relay">Source ↗</a></nav>
+<header><small>03 / Localization</small><h1>Locale Relay</h1><p>Compare two JSON catalogs for missing strings, blank translations and changed placeholders.</p></header>
+<section><div class="tools"><strong>JSON inspector</strong><label class="file">Open JSON<input type="file" id="file" accept=".json,application/json"></label><button id="reset" disabled>Sample</button><button id="run">Run check</button><button id="save" disabled>Export ↓</button></div>
+<div class="workspace"><textarea id="data" spellcheck="false" aria-label="JSON input"></textarea><div><strong id="status" role="status"></strong><ul id="rows"></ul></div></div></section>
+<footer>Compare source and target maps. Sample text is fictional. All input stays in this tab.</footer></main><script type="module">import {start} from '../review-ui.mjs';import {check} from './check.mjs';start(check)</script></body></html>

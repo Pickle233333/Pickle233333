@@ -1,0 +1,12 @@
+{
+  "source": {
+    "welcome": "Hello, {name}",
+    "lesson": { "count": "%d words", "review": "Review" },
+    "play": "Listen"
+  },
+  "target": {
+    "welcome": "Hola, {name}",
+    "lesson": { "count": "Palabras", "review": "" },
+    "save": "Guardar"
+  }
+}

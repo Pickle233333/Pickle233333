@@ -1,0 +1,18 @@
+[
+  {
+    "id": "example-icon",
+    "creator": "Example Studio",
+    "source": "https://example.org/icon",
+    "license": "CC-BY-4.0",
+    "notice": "credits/icon.txt",
+    "modified": true,
+    "changes": "Converted to SVG"
+  },
+  {
+    "id": "example-map",
+    "creator": "",
+    "source": "https://example.org/map",
+    "license": "NOASSERTION",
+    "modified": true
+  }
+]

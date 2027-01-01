@@ -12,6 +12,10 @@ I build language apps and small engineering tools. My projects range from depend
 
 **[Wave Atlas ↗](https://pickle233333.github.io/Pickle233333/wave-atlas/)** · Local waveform editor with stereo PCM WAV export · [Code and tests](https://github.com/Pickle233333/Pickle233333/tree/main/wave-atlas)
 
+**[Locale Relay ↗](https://pickle233333.github.io/Pickle233333/locale-relay/)** · Compare nested JSON translations and catch missing keys or mismatched format arguments before release. · [Code and tests](https://github.com/Pickle233333/Pickle233333/tree/main/locale-relay)
+
+**[Notice Lens ↗](https://pickle233333.github.io/Pickle233333/notice-lens/)** · Check a credit inventory for missing authors, duplicate asset IDs and unrecorded adaptations. · [Code and tests](https://github.com/Pickle233333/Pickle233333/tree/main/notice-lens)
+
 ### 01　/　Build engineering
 
 **[Bundle Scope](https://github.com/Pickle233333/bundle-scope)** · Python · CI · [Explore a release diff ↗](https://pickle233333.github.io/bundle-scope/)
@@ -56,6 +60,10 @@ Look up words in English and save them for your next IELTS review session.
 **[Build Prism ↗](https://pickle233333.github.io/Pickle233333/build-prism/)** · 关键路径模拟器和 Node.js 命令行分析工具 · [源码与测试](https://github.com/Pickle233333/Pickle233333/tree/main/build-prism)
 
 **[Wave Atlas ↗](https://pickle233333.github.io/Pickle233333/wave-atlas/)** · 本地波形剪辑与 PCM WAV 导出 · [源码与测试](https://github.com/Pickle233333/Pickle233333/tree/main/wave-atlas)
+
+**[Locale Relay ↗](https://pickle233333.github.io/Pickle233333/locale-relay/)** · 对比两份语言包，找到漏译、空白文案和参数顺序错误。 · [源码与测试](https://github.com/Pickle233333/Pickle233333/tree/main/locale-relay)
+
+**[Notice Lens ↗](https://pickle233333.github.io/Pickle233333/notice-lens/)** · 批量检查素材清单里的署名、来源、许可记录和修改说明是否齐全。 · [源码与测试](https://github.com/Pickle233333/Pickle233333/tree/main/notice-lens)
 
 ### 01　/　构建工具
 
