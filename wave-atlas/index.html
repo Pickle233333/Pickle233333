@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wave Atlas · Pickle</title><link rel="stylesheet" href="../studio.css">
+<body class="audio"><main><nav><a href="../">← Pickle</a><a href="https://github.com/Pickle233333/Pickle233333/tree/main/wave-atlas">Source ↗</a></nav>
+<header><small>02 / Audio tools</small><h1>Wave Atlas</h1><p>Drag across the waveform to cut a clip. Audio stays in this tab.</p></header>
+<section><div class="tools"><strong id="name">Synthetic pulse demo</strong><label class="file">Open audio<input type="file" accept="audio/*" id="file"></label><button id="reset">Select all</button></div>
+<p role="alert" id="error"></p>
+<div class="metrics"><div>Start<b id="a"></b></div><div>End<b id="b"></b></div><div>Selection<b id="duration"></b></div></div>
+<canvas aria-label="Audio waveform. Set selection with the two sliders below."></canvas>
+<div class="trim"><label>Start <input type="range" id="from" min="0"></label><label>End <input type="range" id="to" min="1"></label></div>
+<div class="tools"><strong id="format"></strong><button id="play">▶ Preview</button><button id="save">Export WAV ↓</button></div></section>
+<footer>Mono or stereo · up to 20 MB · WAV export uses the browser’s playback rate</footer></main>
+<script type="module" src="ui.mjs"></script></body></html>

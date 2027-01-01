@@ -1,0 +1,9 @@
+[
+  {"id":"Resolve","ms":320},
+  {"id":"Compile","ms":1480,"deps":["Resolve"]},
+  {"id":"Assets","ms":760,"deps":["Resolve"]},
+  {"id":"Index","ms":650,"deps":["Assets"]},
+  {"id":"Unit tests","ms":910,"deps":["Compile"]},
+  {"id":"Package","ms":450,"deps":["Compile","Index"]},
+  {"id":"Publish","ms":290,"deps":["Package","Unit tests"]}
+]

@@ -1,10 +1,16 @@
-[![Pickle · Language tools and interaction design](sky.svg)](https://pickle233333.github.io/Pickle233333/)
+[![Pickle · Build tools, audio and language apps](sky.svg)](https://pickle233333.github.io/Pickle233333/)
 
 ## Hi, I’m Pickle.
 
-I build mobile learning apps and the tools I use to ship them. My recent work spans offline Spanish dictionaries, gesture-driven interfaces and release size checks.
+I build language apps and small engineering tools. My projects range from dependency graphs and audio processing to offline dictionaries and gesture-driven interfaces.
 
 **[Explore my portfolio ↗](https://pickle233333.github.io/Pickle233333/)** · [中文版](https://pickle233333.github.io/Pickle233333/zh.html)
+
+### Interactive tools
+
+**[Build Prism ↗](https://pickle233333.github.io/Pickle233333/build-prism/)** · Critical path simulator for parallel builds, with a Node.js CLI · [Code and tests](https://github.com/Pickle233333/Pickle233333/tree/main/build-prism)
+
+**[Wave Atlas ↗](https://pickle233333.github.io/Pickle233333/wave-atlas/)** · Local waveform editor with stereo PCM WAV export · [Code and tests](https://github.com/Pickle233333/Pickle233333/tree/main/wave-atlas)
 
 ### 01　/　Build engineering
 
@@ -24,7 +30,7 @@ See how many words you’ll review each day, check which ones are due, and expor
 
 ### 03　/　More projects
 
-**[HolaPickle](https://pickle233333.github.io/holapickle/official/)** · [Spanish · Mobile](https://github.com/Pickle233333/holapickle)
+**[Palab](https://pickle233333.github.io/holapickle/official/)** · [Spanish · Mobile](https://github.com/Pickle233333/holapickle)
 
 Learn a few words each day, look up unfamiliar terms as you go, and practice dictation.
 
@@ -45,6 +51,12 @@ Look up words in English and save them for your next IELTS review session.
 
 **[浏览作品集 ↗](https://pickle233333.github.io/Pickle233333/zh.html)**　·　[西语学习](https://pickle233333.github.io/holapickle/official/)　·　[对话星图](https://pickle233333.github.io/pickle-nebula/)
 
+### 互动工具
+
+**[Build Prism ↗](https://pickle233333.github.io/Pickle233333/build-prism/)** · 关键路径模拟器和 Node.js 命令行分析工具 · [源码与测试](https://github.com/Pickle233333/Pickle233333/tree/main/build-prism)
+
+**[Wave Atlas ↗](https://pickle233333.github.io/Pickle233333/wave-atlas/)** · 本地波形剪辑与 PCM WAV 导出 · [源码与测试](https://github.com/Pickle233333/Pickle233333/tree/main/wave-atlas)
+
 ### 01　/　构建工具
 
 **[Bundle Scope](https://github.com/Pickle233333/bundle-scope)** · Python · CI · [体验版本对比 ↗](https://pickle233333.github.io/bundle-scope/)
@@ -64,7 +76,7 @@ Look up words in English and save them for your next IELTS review session.
 
 ### 03　/　更多作品
 
-**[HolaPickle](https://pickle233333.github.io/holapickle/official/)**　西语学习　·　[Spanish · Mobile](https://github.com/Pickle233333/holapickle)
+**[Palab](https://pickle233333.github.io/holapickle/official/)**　西语学习　·　[Spanish · Mobile](https://github.com/Pickle233333/holapickle)
 
 把每日单词、查词和听写放在一起，在学习中途也能随时探索一个新词。
 

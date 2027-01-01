@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build Prism · Pickle</title><link rel="stylesheet" href="../studio.css">
+<body><main><nav><a href="../">← Pickle</a><a href="https://github.com/Pickle233333/Pickle233333/tree/main/build-prism">Source ↗</a></nav>
+<header><small>01 / Build engineering</small><h1>Build Prism</h1>
+<p>Which task is holding up your build? Adjust a duration to see the critical path shift.</p></header>
+<section><div class="tools"><strong id="source">Sample pipeline</strong><label class="file">Open JSON<input type="file" accept=".json,application/json" id="file"></label><button id="reset">Reset</button><button id="save">Export report ↓</button></div>
+<p role="alert" id="error"></p>
+<div class="metrics"><div>Critical path<b id="total"></b></div><div>Serial time<b id="serial"></b></div><div>Change<b id="delta"></b></div></div>
+<div id="chart"></div><p><i></i> Zero slack　 ·　 Unlimited workers</p>
+<div class="controls"><select aria-label="Task" id="pick"></select><input id="time" type="range" min="1" aria-label="Task duration"><output id="ms"></output></div>
+<p id="detail"></p></section><footer>Try increasing Index to 1,500 ms. <a href="sample.json">Sample JSON ↗</a></footer></main>
+<script type="module" src="ui.mjs"></script></body></html>
