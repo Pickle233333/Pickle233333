@@ -8,6 +8,8 @@ I build language apps and small engineering tools. My projects range from depend
 
 ### Interactive tools
 
+**[Shelfscan ↗](https://pickle233333.github.io/Pickle233333/shelfscan/)** · Searchable offline file index with streaming duplicate detection · [CLI and tests](https://github.com/Pickle233333/Pickle233333/tree/main/shelfscan)
+
 **[Build Prism ↗](https://pickle233333.github.io/Pickle233333/build-prism/)** · Critical path simulator for parallel builds, with a Node.js CLI · [Code and tests](https://github.com/Pickle233333/Pickle233333/tree/main/build-prism)
 
 **[Wave Atlas ↗](https://pickle233333.github.io/Pickle233333/wave-atlas/)** · Local waveform editor with stereo PCM WAV export · [Code and tests](https://github.com/Pickle233333/Pickle233333/tree/main/wave-atlas)
@@ -56,6 +58,8 @@ Look up words in English and save them for your next IELTS review session.
 **[浏览作品集 ↗](https://pickle233333.github.io/Pickle233333/zh.html)**　·　[西语学习](https://pickle233333.github.io/holapickle/official/)　·　[对话星图](https://pickle233333.github.io/pickle-nebula/)
 
 ### 互动工具
+
+**[Shelfscan ↗](https://pickle233333.github.io/Pickle233333/shelfscan/)**　离线文件索引与重复内容检查　·　[源码与测试](https://github.com/Pickle233333/Pickle233333/tree/main/shelfscan)
 
 **[Build Prism ↗](https://pickle233333.github.io/Pickle233333/build-prism/)** · 关键路径模拟器和 Node.js 命令行分析工具 · [源码与测试](https://github.com/Pickle233333/Pickle233333/tree/main/build-prism)
 

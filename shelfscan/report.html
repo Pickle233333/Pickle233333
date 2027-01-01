@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shelfscan · File atlas</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1120px;padding:clamp(18px,4vw,60px);background:#11151b;color:#fcfcfd;font:16px/1.5 system-ui}
+header,.row,nav,footer{display:flex;align-items:center;gap:15px}header,footer{justify-content:space-between}header{border-bottom:1px solid #323d46;padding-bottom:20px}
+b,button.on{color:#95f3dc}h1{font-size:clamp(40px,7vw,78px);line-height:1.04;letter-spacing:-.065em;margin:42px 0 18px}
+small,output,footer{color:#aebccb;font:13px/1.5 ui-monospace,monospace}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+input,select,button{font:inherit;background:#202934;color:white;border:1px solid #3c4855;border-radius:15px;padding:12px 15px;min-width:0}button,select{cursor:pointer}input{flex:1}
+nav{margin:40px 0 18px;flex-wrap:wrap;gap:8px}section{margin:16px 0 25px}.row{border-top:1px solid #2c343f;padding:16px 0}.row>span{flex:1;overflow-wrap:anywhere}.row small{display:block}.row em{font:12px monospace;color:#ffae80}.chip{width:48px;text-align:center;border-radius:10px;padding:10px 0;font:bold 12px monospace;background:#243436}button.on{border-color:#95f3dc}footer{margin-top:18px}button:disabled{opacity:.35}
+@media(max-width:650px){input{flex-basis:100%}.chip{display:none}.row{font-size:14px;gap:8px}nav button,select{font-size:14px;padding:10px}footer{gap:6px}footer button{padding:8px}}
+</style>
+<header><b>▥　Shelfscan</b><small id="type"></small></header>
+<h1 id="title"></h1><output id="stats"></output>
+<nav><input type=search id="q" aria-label="Search files"><select id="kind" aria-label="Filter"></select><button id="dups" aria-pressed="false"></button><button id="order"></button></nav>
+<output id="count" aria-live="polite"></output><section></section><footer><button id="prev">←</button><span id="num"></span><button id="next">→</button></footer><p><small id="note"></small></p>
+<script>
+const data=/*DATA*/null, el=id=>document.getElementById(id)
+if(data) {
+const cn=!data.demo&&navigator.language.startsWith('zh'), t=(a,b)=>cn?b:a
+const fmt=n=>{let i=0;while(n>=1024&&i<4){i++;n/=1024}return n.toFixed(i?1:0)+' '+['B','KiB','MiB','GiB','TiB'][i]}
+el('type').textContent=data.demo?'SAMPLE / FICTIONAL FILES':t('LOCAL REPORT','本机文件索引')
+el('title').textContent=t('Your file shelf','作品与版本')
+el('stats').textContent=data.files.length+t(' files',' 个文件')+'　/　'+data.sets+t(' duplicate sets',' 组同内容文件')+'　/　'+fmt(data.bytes)+t(' in extra copies',' 额外副本')
+el('note').textContent=data.demo?'Explore synthetic data. Run the CLI locally to make a private report with working links.':t('Read-only snapshot. No files removed. Duplicate content may belong to different builds. Skipped entries or hashes: ','只读快照，未删除文件。相同内容可能被不同版本使用。未完成的读取或校验有 ')+data.skipped.length
+el('q').placeholder=t('Search a name or version','搜索名称或版本，例如 Prism')
+el('dups').textContent=t('Duplicates','只看重复')
+el('kind').add(new Option(t('All types','全部类型'),''))
+for(const k of [...new Set(data.files.map(x=>x.kind))].sort()) el('kind').add(new Option(k,k))
+let page=0,dup=false,large=false
+function draw(){
+const key=el('q').value.trim().toLowerCase()
+const rows=data.files.filter(f=>(!dup||f.match)&&(!el('kind').value||el('kind').value===f.kind)&&f.name.toLowerCase().includes(key))
+if(dup) rows.sort((a,b)=>large?b.size-a.size||a.match-b.match:a.match-b.match)
+else if(large) rows.sort((a,b)=>b.size-a.size)
+const list=document.querySelector('section')
+list.replaceChildren()
+el('count').textContent=rows.length+t(' results',' 项结果')
+el('dups').classList.toggle('on',dup);el('dups').setAttribute('aria-pressed',String(dup))
+el('order').textContent=large?t('Largest ↓','最大优先'):dup?t('By group','按组排列'):t('Newest ↓','最新优先')
+for(const f of rows.slice(page*32,page*32+32)){
+ const item=document.createElement('div');item.className='row'
+ const add=(tag,text,parent=item)=>{const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+ add('b',f.kind.slice(0,3).toUpperCase()).className='chip'
+ const label=add('span',''),path=f.name.split('/'),file=path.pop()
+ const a=add(data.demo?'strong':'a',file,label)
+ if(!data.demo)a.href='./'+f.name.split('/').map(encodeURIComponent).join('/')
+ add('small',(path.join('/')||'.')+'　·　'+new Date(f.time).toISOString().slice(0,10),label)
+ if(f.match)add('em','#'+f.match)
+ add('small',fmt(f.size))
+ list.append(item)
+}
+el('prev').disabled=page===0;el('next').disabled=(page+1)*32>=rows.length
+el('num').textContent=(page+1)+' / '+Math.max(1,Math.ceil(rows.length/32))
+}
+function reset(){page=0;draw()}
+el('q').oninput=el('kind').onchange=reset
+el('dups').onclick=()=>{dup=!dup;reset()}
+el('order').onclick=()=>{large=!large;reset()}
+for(const [id,n] of [['prev',-1],['next',1]])el(id).onclick=()=>{page+=n;draw();el('q').scrollIntoView({block:'center'})}
+draw()
+}
+</script></html>
